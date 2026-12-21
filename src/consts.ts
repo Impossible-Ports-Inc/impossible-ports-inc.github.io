@@ -1,6 +1,7 @@
 export const SITE_TITLE = 'Impossible Ports Inc';
+export const SITE_TAGLINE = "So you think Dreamcast can't run what?";
 export const SITE_DESCRIPTION =
-  'A community putting things on the Sega Dreamcast that were never supposed to fit.';
+  'We are a community supporting quality ports to the Sega Dreamcast';
 
 export const HOME_NEWS_COUNT = 3;
 export const HOME_RELEASED_COUNT = 5;
