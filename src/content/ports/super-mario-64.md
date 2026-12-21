@@ -1,7 +1,7 @@
 ---
 title: "Super Mario 64"
 description: "An update of mrneo240's 2020 port, with VMU saves."
-updated: 2026-08-24
+updated: 2026-01-09
 game: "Super Mario 64"
 platform: "Nintendo 64"
 authors: ["jnmartin84", "mrneo240"]
