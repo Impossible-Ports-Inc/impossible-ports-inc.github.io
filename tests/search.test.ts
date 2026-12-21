@@ -6,7 +6,7 @@ const gta3 = buildIndex(['DCA3 Liberty', 'Grand Theft Auto III', 'PC'], ['Made b
 const vice = buildIndex(['DCA3 Miami', 'Grand Theft Auto: Vice City'], []);
 const kart = buildIndex(['Mario Kart 64', 'Nintendo 64'], ['Pokémon-free racing']);
 const zelda = buildIndex(['The Legend of Zelda: Ocarina of Time', "Majora's Mask"], []);
-const outrun = buildIndex(['OutRunners'], []);
+const outrun = buildIndex(['OutRunners'], ['A foot racer, with footage']);
 
 const cases: [string, ReturnType<typeof buildIndex>, boolean][] = [
   ['', gta3, true],
@@ -31,10 +31,13 @@ const cases: [string, ReturnType<typeof buildIndex>, boolean][] = [
   ['mm', zelda, true],
   ['or', outrun, true],
   ['halo', kart, false],
+  ['runners', outrun, true],
+  ['foot', outrun, true],
+  ['oot', outrun, false],
 ];
 
 for (const [query, index, expected] of cases) {
-  test(`"${query}" ${expected ? 'finds' : 'does not find'} ${index.text}`, () => {
+  test(`"${query}" ${expected ? 'finds' : 'does not find'} ${index.names}`, () => {
     assert.equal(matches(query, index), expected);
   });
 }

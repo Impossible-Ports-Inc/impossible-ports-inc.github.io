@@ -26,20 +26,27 @@ export function initials(name: string): string[] {
 }
 
 export interface Index {
+  names: string;
   text: string;
   initials: string;
 }
 
-/** `names` are matched by text and by initials, `text` by text only. */
+/**
+ * `names` match anywhere and by initials. `text` matches from the start of a word only, so that
+ * "oot" does not find "foot" or "footage".
+ */
 export const buildIndex = (names: string[], text: string[]): Index => ({
-  text: plain([...names, ...text].join(' ')),
+  names: plain(names.join(' ')),
+  text: ` ${plain(text.join(' '))}`,
   initials: [...new Set(names.flatMap(initials))].join(' '),
 });
 
 export function matches(query: string, index: Index): boolean {
   const terms = plain(query).split(' ').filter(Boolean);
   const hit = (term: string) =>
-    index.text.includes(term) || (term.length > 1 && index.initials.includes(term));
+    index.names.includes(term) ||
+    index.text.includes(` ${term}`) ||
+    (term.length > 1 && index.initials.includes(term));
   // The second test lets "g t a" and "G.T.A." work like "gta".
   return (
     terms.every(hit) ||
