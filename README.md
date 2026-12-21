@@ -30,7 +30,10 @@ basedOn: some decompilation # optional
 ownFiles: true             # optional, needs the player's own game files
 source: https://github.com/someone/my-port # optional
 website: https://example.com # optional
-video: https://example.com/video # optional
+youtube:                   # optional, up to 3; the author's own video first, then press coverage
+  - url: https://www.youtube.com/watch?v=xxxxxxxxxxx
+    title: Title of the video
+    channel: Name of the channel
 onlineBuilder: https://example.com/build # optional, builds a disc image in the browser
 image: /images/my-port.jpg # optional, in public/images; otherwise a title card is drawn
 imageCredit:               # optional
