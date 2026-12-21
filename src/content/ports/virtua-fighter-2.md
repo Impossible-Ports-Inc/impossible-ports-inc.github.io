@@ -8,6 +8,10 @@ stage: "upcoming"
 status: "\"Coming soon\""
 video: "https://www.youtube.com/watch?v=rkVqORmsAvE"
 website: "https://www.youtube.com/@jnmartin84"
+image: /images/ports/virtua-fighter-2.jpg
+imageCredit:
+  name: jnmartin84
+  url: https://www.youtube.com/watch?v=rkVqORmsAvE
 ---
 
 Shown in a pre-release video in December 2026.
