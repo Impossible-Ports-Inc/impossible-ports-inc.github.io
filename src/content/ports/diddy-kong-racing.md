@@ -1,7 +1,7 @@
 ---
 title: "Diddy Kong Racing"
 description: "Rare's kart racer, running at 60 fps on most maps."
-updated: 2026-12-10
+updated: 2026-07-17
 game: "Diddy Kong Racing"
 platform: "Nintendo 64"
 authors: ["Bruceleeto", "dfchil", "Falco Girgis"]
