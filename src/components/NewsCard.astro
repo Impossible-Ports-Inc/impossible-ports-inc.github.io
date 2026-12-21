@@ -1,0 +1,25 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Card from './Card.astro';
+import FormattedDate from './FormattedDate.astro';
+interface Props {
+  post: CollectionEntry<'news'>;
+}
+const { post } = Astro.props;
+const { image, title, date, description } = post.data;
+---
+
+<Card href={`/news/${post.id}/`} title={title}>
+  {image && <img slot="art" src={image} alt="" loading="lazy" />}
+  <p class="muted"><FormattedDate date={date} /></p>
+  <p>{description}</p>
+</Card>
+
+<style>
+  img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+</style>

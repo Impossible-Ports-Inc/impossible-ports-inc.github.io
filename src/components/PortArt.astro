@@ -1,0 +1,53 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props {
+  port: CollectionEntry<'ports'>;
+}
+const { id, data } = Astro.props.port;
+// A stable hue per port, so every drawn title card looks different.
+const hue = [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+---
+
+{
+  data.image ? (
+    <img class="art" src={data.image} alt="" loading="lazy" />
+  ) : (
+    <div class="art card" style={`--h:${hue}`} aria-hidden="true">
+      <span class="from">{data.platform}</span>
+      <strong>{data.title}</strong>
+      <span class="to">Dreamcast</span>
+    </div>
+  )
+}
+
+<style>
+  .art {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+  }
+  .card {
+    box-sizing: border-box;
+    padding: 0.8rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+      repeating-linear-gradient(0deg, rgb(0 0 0 / 0.22) 0 2px, transparent 2px 4px),
+      radial-gradient(circle at 85% 110%, hsl(var(--h) 85% 48%), transparent 62%),
+      linear-gradient(160deg, hsl(calc(var(--h) + 45) 60% 14%), hsl(var(--h) 65% 24%));
+    color: #fff;
+    text-shadow: 0 2px 4px #000;
+  }
+  .card strong {
+    font: 1.5rem/1.1 var(--slab);
+  }
+  .card span {
+    font-size: 0.75rem;
+    font-weight: bold;
+  }
+  .to {
+    align-self: flex-end;
+  }
+</style>

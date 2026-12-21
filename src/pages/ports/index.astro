@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import PortCard from '../../components/PortCard.astro';
+import { LINKS } from '../../consts';
+import { getPorts } from '../../lib';
+const ports = await getPorts();
+const groups = [
+  { title: 'Released', ports: ports.filter((p) => p.data.stage === 'released') },
+  { title: 'Upcoming', ports: ports.filter((p) => p.data.stage === 'upcoming') },
+].filter((group) => group.ports.length > 0);
+---
+
+<Base title="Dreamcast Ports" description="Impossible homebrew ports for the Sega Dreamcast, newest updates first.">
+  <h1>Dreamcast Ports</h1>
+  <p class="section-sub">{ports.length} {ports.length === 1 ? 'port' : 'ports'}, most recently updated first</p>
+  {
+    groups.map((group) => (
+      <section>
+        <h2>{group.title}</h2>
+        <ul class="grid">
+          {group.ports.map((port) => (
+            <PortCard port={port} />
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+  <p>
+    Listed ports belong to their own authors; being listed here does not make them Impossible Ports
+    Inc projects. Missing one, or is something wrong? <a href={LINKS.discord}>Tell us on Discord</a>.
+  </p>
+</Base>

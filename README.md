@@ -1,0 +1,41 @@
+# impossible-ports-inc.github.io
+
+The [Impossible Ports Inc](https://impossible-ports-inc.github.io) website, built with [Astro](https://astro.build).
+
+```sh
+npm install
+npm run dev      # local preview
+npm run build    # type check and build into dist/
+```
+
+Pushing to `main` builds and deploys the site with GitHub Actions. Pull requests are built, not deployed.
+
+## Add or update a port
+
+One Markdown file per port in `src/content/ports/`; the file name becomes the URL. Please open one PR per port.
+
+```md
+---
+title: My Port
+description: One sentence for the card.
+updated: 2026-12-21        # last commit or release; sets the order
+game: The Original Game
+platform: Nintendo 64      # platform of the version it is ported from
+authors: [someone]
+stage: released            # or upcoming: nothing for players to try yet
+status: Playable
+basedOn: some decompilation # optional
+ownFiles: true             # needs the player's own game files
+source: https://github.com/someone/my-port # optional
+website: https://example.com # optional
+image: /images/my-port.jpg # optional, in public/images; otherwise a title card is drawn
+---
+
+Longer description.
+```
+
+The home page shows the 8 most recently updated ports. When a port gets an update, change its `updated` date.
+
+## Add a news entry
+
+One Markdown file per entry in `src/content/news/`, with `title`, `description`, `date`, and optionally `image` and `imageAlt`. The home page shows the newest 3. Please open one PR per entry.

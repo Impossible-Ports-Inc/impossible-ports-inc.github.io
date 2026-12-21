@@ -1,0 +1,128 @@
+/* Layout follows skmp.dev; colours, type and trimmings follow dca3.net. */
+:root {
+  color-scheme: dark;
+  --gold: #dfa539;
+  --gold-soft: #c9b26b;
+  --pink: #fe96e1;
+  --blue: #3b6cf0;
+  --sky: #5fc3f5;
+  --panel: #161616;
+  --panel-edge: #303030;
+  --muted: #a9a9a9;
+  --slab: 'Alfa Slab One', 'Rockwell', serif;
+  --bar: linear-gradient(90deg, #dfa539, #c2410c 30%, #2f5fe0 75%, #5fc3f5);
+}
+html {
+  scrollbar-color: var(--gold) #0d0f13;
+}
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font: 16px/1.6 Verdana, Arial, Helvetica, sans-serif;
+  overflow-wrap: break-word;
+  cursor: url('/images/cursor.png'), default;
+}
+a,
+summary {
+  color: var(--gold);
+  font-weight: bold;
+  cursor: url('/images/cursor-selected.png'), pointer;
+}
+a:hover {
+  color: #fff;
+}
+:focus-visible {
+  outline: 3px solid var(--sky);
+  outline-offset: 3px;
+}
+main {
+  width: 960px;
+  max-width: calc(100% - 2rem);
+  margin: auto;
+  padding: 2rem 0 3rem;
+}
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+  font-weight: 400;
+  font-family: var(--slab);
+}
+h1 {
+  font-size: clamp(1.9rem, 6vw, 2.9rem);
+}
+h2 {
+  font-size: clamp(1.6rem, 4.5vw, 2.1rem);
+}
+h3 {
+  font-size: 1.05rem;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+code {
+  background: #262626;
+  padding: 0.1em 0.35em;
+}
+.muted {
+  color: var(--muted);
+}
+.section-sub {
+  color: var(--muted);
+  margin: -0.25rem 0 1.25rem;
+}
+section + section {
+  margin-top: 3rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.prose {
+  max-width: 720px;
+  margin: auto;
+}
+.prose h2 {
+  margin-top: 2rem;
+  font-size: 1.4rem;
+}
+.button {
+  display: inline-block;
+  padding: 0.6rem 1.1rem;
+  background: var(--gold);
+  color: #000;
+  text-decoration: none;
+}
+.button:hover {
+  background: #fff;
+  color: #000;
+}
+.button.alt {
+  background: #262626;
+  color: #fff;
+}
+.button.alt:hover {
+  background: #fff;
+  color: #000;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+.badge {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  background: var(--pink);
+  color: #000;
+  font-size: 0.75rem;
+  font-weight: bold;
+}

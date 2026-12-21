@@ -1,0 +1,59 @@
+---
+interface Props {
+  href: string;
+  title: string;
+}
+const { href, title } = Astro.props;
+---
+
+<li>
+  <slot name="art" />
+  <div class="body">
+    <h3><a href={href}>{title}</a></h3>
+    <slot />
+  </div>
+</li>
+
+<style>
+  li {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: var(--panel);
+    border: 1px solid var(--panel-edge);
+    transition:
+      border-color 0.2s,
+      transform 0.2s;
+  }
+  li:hover,
+  li:focus-within {
+    border-color: var(--gold);
+    transform: translateY(-2px);
+  }
+  .body {
+    padding: 0.8rem 1rem 1rem;
+    font-size: 0.85rem;
+  }
+  .body :global(p) {
+    margin: 0.25rem 0 0;
+  }
+  a {
+    color: #fff;
+    font-weight: 400;
+    text-decoration: none;
+  }
+  /* The whole card is clickable, through one real link. */
+  a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    li {
+      transition: none;
+    }
+    li:hover {
+      transform: none;
+    }
+  }
+</style>
