@@ -11,6 +11,10 @@ ownFiles: true
 basedOn: "mrneo240's 2020 Dreamcast port, built on the Super Mario 64 decompilation"
 source: "https://github.com/jnmartin84/sm64-dc"
 onlineBuilder: "https://colab.research.google.com/drive/1TZtuI3QbSiIr6uFsgaGUr-7At5fwLdN5"
+image: /images/ports/super-mario-64.jpg
+imageCredit:
+  name: jnmartin84
+  url: https://github.com/jnmartin84/sm64-dc
 ---
 
 Addresses the audio and visual issues of the 2020 port and adds saving to the VMU. It uses hardware-mixed audio and a direct PowerVR renderer.
