@@ -16,46 +16,64 @@ const colors = [
 const [dark, light] = colors[[...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 9973, 7) % colors.length];
 ---
 
-{
-  data.image ? (
-    <img class="art" src={data.image} alt="" loading="lazy" />
-  ) : (
-    <div class="art card" style={`--dark:${dark};--light:${light}`} aria-hidden="true">
-      <span class="from">{data.platform ?? ''}</span>
-      <strong>{data.title}</strong>
-      <span class="to">Dreamcast</span>
-    </div>
-  )
-}
+<div
+  class:list={['art', { drawn: !data.image }]}
+  style={data.image ? undefined : `--dark:${dark};--light:${light}`}
+  aria-hidden="true"
+>
+  {data.image && <img src={data.image} alt="" loading="lazy" />}
+  {data.platform && <span class="from">{data.platform}</span>}
+  {!data.image && <strong>{data.title}</strong>}
+  <span class="to">Dreamcast</span>
+</div>
 
 <style>
   .art {
-    display: block;
-    width: 100%;
-    height: 170px;
-    object-fit: cover;
-  }
-  .card {
+    position: relative;
     box-sizing: border-box;
+    height: 170px;
     padding: 0.8rem 1rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    color: var(--white);
+    text-shadow: 0 2px 4px #000;
+  }
+  .drawn {
     background:
       repeating-linear-gradient(0deg, rgb(0 0 0 / 0.22) 0 2px, transparent 2px 4px),
       radial-gradient(circle at 90% 115%, var(--light), transparent 60%),
       linear-gradient(160deg, #000, var(--dark));
-    color: var(--white);
-    text-shadow: 0 2px 4px #000;
   }
-  .card strong {
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  strong {
     font: 1.5rem/1.1 var(--slab);
   }
-  .card span {
+  span {
+    position: relative;
     font-size: 0.75rem;
     font-weight: bold;
   }
+  /* Keeps the labels readable on any screenshot. */
+  img ~ span {
+    margin: 0 -0.4rem;
+    padding: 0.15rem 0.4rem;
+    background: rgb(0 0 0 / 0.75);
+  }
+  .from {
+    align-self: flex-start;
+  }
   .to {
     align-self: flex-end;
+  }
+  /* Stays at the bottom when the source platform is not known. */
+  img ~ .to {
+    margin-top: auto;
   }
 </style>
