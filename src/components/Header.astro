@@ -1,10 +1,9 @@
 ---
-import { LINKS } from '../consts';
+import Logo from './Logo.astro';
 const nav = [
   ['Home', '/'],
   ['News', '/news/'],
   ['Dreamcast Ports', '/ports/'],
-  ['Online Builder', LINKS.builder],
 ];
 const path = Astro.url.pathname;
 const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
@@ -13,7 +12,8 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
 <header>
   <nav aria-label="Main">
     <a class="logo" href="/" aria-label="Impossible Ports Inc home">
-      <span>impossible</span> ports inc
+      <Logo size={40} />
+      <div><span>impossible</span> ports inc</div>
     </a>
     <div class="links">
       {
@@ -43,6 +43,9 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
     text-decoration: none;
   }
   .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
     font: 1.35rem/1.2 var(--slab);
     color: #fff;
   }
