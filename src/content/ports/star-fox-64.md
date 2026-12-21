@@ -11,6 +11,10 @@ ownFiles: true
 basedOn: "sonicdcer's Star Fox 64 decompilation"
 source: "https://github.com/jnmartin84/sf64-dc"
 onlineBuilder: "https://colab.research.google.com/drive/1Suq7tQBAULNhyqxRV6TTFjnrDPYgndGm"
+image: /images/ports/star-fox-64.jpg
+imageCredit:
+  name: jnmartin84
+  url: https://github.com/jnmartin84/sf64-dc
 ---
 
 The August 2026 update brought hardware-mixed audio and a direct PowerVR renderer.
