@@ -1,7 +1,7 @@
 ---
 title: "Super Smash Bros."
 description: "The original Nintendo 64 brawler, native on the Dreamcast."
-updated: 2026-10-10
+updated: 2026-10-06
 game: "Super Smash Bros."
 platform: "Nintendo 64"
 authors: ["beigeceleron"]
