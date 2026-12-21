@@ -10,6 +10,10 @@ status: "Playable from start to finish, according to the project"
 ownFiles: true
 basedOn: "ScummVM's grim engine"
 source: "https://github.com/C-DCPort/EscapeMonkeyIsland-DC"
+image: /images/ports/escape-from-monkey-island.jpg
+imageCredit:
+  name: C-DC
+  url: https://www.youtube.com/watch?v=S4PcNgLGq04
 ---
 
 Has a native PowerVR renderer, re-encoded cutscenes, AICA audio and VMU saves. The disc image is too big for a CD-R, so real hardware needs an optical drive emulator or DreamShell.
