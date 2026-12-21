@@ -15,7 +15,7 @@ const p = port.data;
 const { Content } = await render(port);
 ---
 
-<Base title={p.title} description={p.description} image={p.image}>
+<Base title={p.title} description={p.description}>
   <article class="prose">
     <h1>{p.title}</h1>
     {p.stage === 'upcoming' && <span class="badge">Upcoming</span>}
@@ -61,7 +61,7 @@ const { Content } = await render(port);
     font-size: 0.9rem;
   }
   dt {
-    color: var(--gold);
+    color: var(--orange);
     font-weight: bold;
   }
   dd {

@@ -8,17 +8,22 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 interface Props {
   title?: string;
   description?: string;
-  image?: string;
-  type?: 'website' | 'article';
+  /** Publication date; marks the page as an article. */
+  published?: Date;
+  header?: boolean;
 }
 const {
   title,
   description = SITE_DESCRIPTION,
-  image,
-  type = 'website',
+  published,
+  header = true,
 } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE_TITLE}` : SITE_TITLE;
-const url = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname;
+const url = new URL(path, Astro.site);
+// Rendered from the page itself by scripts/previews.mjs.
+const preview = new URL(`/og/${path === '/' ? 'home' : path.slice(1, -1)}.jpg`, Astro.site);
+const previewAlt = `Preview of the page "${title ?? SITE_TITLE}"`;
 ---
 
 <!doctype html>
@@ -33,16 +38,26 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <link rel="canonical" href={url} />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title={`${SITE_TITLE} news`} href="/rss.xml" />
-    <meta property="og:type" content={type} />
+    <meta property="og:type" content={published ? 'article' : 'website'} />
     <meta property="og:site_name" content={SITE_TITLE} />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:url" content={url} />
     <meta property="og:title" content={title ?? SITE_TITLE} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={new URL(image ?? '/images/logo.png', Astro.site)} />
-    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    <meta property="og:image" content={preview} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={previewAlt} />
+    {published && <meta property="article:published_time" content={published.toISOString()} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title ?? SITE_TITLE} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={preview} />
+    <meta name="twitter:image:alt" content={previewAlt} />
   </head>
   <body>
-    <Header />
+    {header && <Header />}
     <main><slot /></main>
     <Footer />
   </body>

@@ -15,7 +15,7 @@ const { title, description, date, image, imageAlt } = post.data;
 const { Content } = await render(post);
 ---
 
-<Base title={title} description={description} image={image} type="article">
+<Base title={title} description={description} published={date}>
   <article class="prose">
     <h1>{title}</h1>
     <p class="muted"><FormattedDate date={date} /></p>

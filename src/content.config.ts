@@ -24,7 +24,7 @@ const ports = defineCollection({
     /** Platform of the version the port is based on. Leave out if the author has not said. */
     platform: z.string().optional(),
     authors: z.array(z.string()).min(1),
-    /** upcoming = announced or in development, nothing for players to try yet. */
+    /** upcoming = announced, or still early in development. */
     stage: z.enum(['released', 'upcoming']),
     status: z.string(),
     basedOn: z.string().optional(),

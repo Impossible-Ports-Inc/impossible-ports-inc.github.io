@@ -14,7 +14,7 @@ const groups = [
 ].map((group) => ({ ...group, ports: ports.filter((p) => p.data.stage === group.stage) }));
 ---
 
-<Base>
+<Base header={false}>
   <section class="hero">
     <Logo size={160} />
     <h1><span>Impossible</span> Ports Inc</h1>
@@ -67,7 +67,7 @@ const groups = [
     margin-top: 1.25rem;
   }
   .hero span {
-    color: var(--gold-soft);
+    color: var(--orange);
   }
   .hero p {
     margin: 0;
@@ -76,14 +76,14 @@ const groups = [
     margin-bottom: 0.75rem;
     font-size: 1.25rem;
     font-style: italic;
-    color: var(--gold);
+    color: var(--peach);
   }
   .group + .group {
     margin-top: 2rem;
   }
   .group h3 {
     font-size: 1.4rem;
-    color: var(--gold-soft);
+    color: var(--peach);
   }
   .all a {
     box-sizing: border-box;
@@ -93,14 +93,14 @@ const groups = [
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    border: 2px dashed var(--gold);
+    border: 2px dashed var(--orange);
     text-decoration: none;
   }
   .all strong {
     font: 1.6rem/1.2 var(--slab);
   }
   .all a:hover {
-    background: var(--gold);
+    background: var(--orange);
     color: #000;
   }
 </style>
