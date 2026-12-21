@@ -33,10 +33,15 @@ website: https://example.com # optional
 video: https://example.com/video # optional
 onlineBuilder: https://example.com/build # optional, builds a disc image in the browser
 image: /images/my-port.jpg # optional, in public/images; otherwise a title card is drawn
+imageCredit:               # optional
+  name: someone
+  url: https://example.com/where-it-comes-from
 ---
 
 Longer description.
 ```
+
+For `image`, use a screenshot of the port itself, not the original game or its box art, at most 800 pixels wide, and credit it.
 
 Leave out what the author has not said, rather than guessing.
 

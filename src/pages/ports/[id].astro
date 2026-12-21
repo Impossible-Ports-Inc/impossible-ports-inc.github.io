@@ -21,6 +21,9 @@ const { Content } = await render(port);
     {p.stage === 'upcoming' && <span class="badge">Upcoming</span>}
     <p>{p.description}</p>
     {p.image && <img src={p.image} alt={`Screenshot of ${p.title}`} />}
+    {p.imageCredit && (
+      <p class="credit">Image: <a href={p.imageCredit.url}>{p.imageCredit.name}</a></p>
+    )}
     <div class="actions">
       {p.website && <a class="button" href={p.website}>Website</a>}
       {p.video && <a class:list={['button', { alt: p.website }]} href={p.video}>Watch video</a>}
@@ -70,5 +73,9 @@ const { Content } = await render(port);
   }
   img {
     width: 100%;
+  }
+  .credit {
+    margin: 0;
+    font-size: 0.8rem;
   }
 </style>
