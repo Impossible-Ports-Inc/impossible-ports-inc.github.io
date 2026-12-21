@@ -1,7 +1,7 @@
 ---
 title: "Doom 64"
 description: "Doom 64 with normal mapping, mostly at 60 fps."
-updated: 2026-05-21
+updated: 2025-02-16
 game: "Doom 64"
 platform: "Nintendo 64"
 authors: ["jnmartin84"]
