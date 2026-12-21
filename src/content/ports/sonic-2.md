@@ -11,6 +11,10 @@ ownFiles: true
 basedOn: "The RSDKv4 decompilation"
 source: "https://github.com/DCRSDK/Sonic2-DC"
 onlineBuilder: "https://colab.research.google.com/drive/181YZAGsc0v9GoGwJRG-voBABzgG49czq"
+image: /images/ports/sonic-2.jpg
+imageCredit:
+  name: DCRSDK
+  url: https://www.youtube.com/watch?v=wXGM3BODa7Y
 ---
 
 Play as Sonic, Tails and Knuckles, with Time Attack and VMU saves.
