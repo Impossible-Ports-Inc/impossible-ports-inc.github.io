@@ -12,6 +12,16 @@ basedOn: "The author's own decompilation of the PC version"
 source: "https://github.com/jnmartin84/sonic-r"
 website: "https://github.com/jnmartin84/sonic-r/blob/main/docs/dreamcast.md"
 onlineBuilder: "https://colab.research.google.com/drive/1Ss1Dzn1lDjZirpeqZ1F9pikTpFTlNXHA"
+youtube:
+  - url: https://www.youtube.com/watch?v=rOgVNehabnA
+    title: "SONIC R OUT NOW"
+    channel: "jnmartin84"
+  - url: https://www.youtube.com/watch?v=LfSLg1dWnko
+    title: "Sonic R on Dreamcast | Gameplay running on real Dreamcast hardware!"
+    channel: "The Dreamcast Junkyard"
+  - url: https://www.youtube.com/watch?v=0f02d4giyDo
+    title: "Sonic R (Sega Saturn vs Dreamcast) Real Hardware Comparison"
+    channel: "VCDECIDE"
 image: /images/ports/sonic-r.jpg
 imageCredit:
   name: jnmartin84
