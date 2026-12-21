@@ -11,6 +11,10 @@ ownFiles: true
 basedOn: "The RSDKv3 decompilation"
 source: "https://github.com/DCRSDK/SonicCD-DC"
 onlineBuilder: "https://colab.research.google.com/drive/1Iy9I1eUzaA6Z-ckLA0nrTYF4QGs75ezq"
+image: /images/ports/sonic-cd.jpg
+imageCredit:
+  name: DCRSDK
+  url: https://www.youtube.com/watch?v=PUB0FSqZvvI
 ---
 
 The project lists the full game, special stages, both soundtracks, videos, Time Attack and saves as working.
