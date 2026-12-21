@@ -49,6 +49,22 @@ const { Content } = await render(port);
       )}
     </dl>
     <Content />
+    {p.youtube.length > 0 && (
+      <>
+        <h2>Videos</h2>
+        <ul class="videos">
+          {p.youtube.map(({ url, title, channel }) => (
+            <li>
+              <a href={url}>
+                <img src={`https://i.ytimg.com/vi/${url.slice(-11)}/mqdefault.jpg`} width="320" height="180" alt="" loading="lazy" />
+                {title}
+              </a>
+              <span class="muted">{channel}</span>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
     <p><a href="/ports/">&laquo; All ports</a></p>
   </article>
 </Base>
@@ -73,6 +89,23 @@ const { Content } = await render(port);
   }
   img {
     width: 100%;
+  }
+  .videos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+    gap: 1rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+  .videos a,
+  .videos img {
+    display: block;
+  }
+  .videos img {
+    margin-bottom: 0.5rem;
   }
   .credit {
     margin: 0;

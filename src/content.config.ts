@@ -33,6 +33,17 @@ const ports = defineCollection({
     source: z.url().optional(),
     website: z.url().optional(),
     video: z.url().optional(),
+    /** Up to 3 videos of the port. Put the author's own first, then press coverage. */
+    youtube: z
+      .array(
+        z.object({
+          url: z.string().regex(/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/),
+          title: z.string(),
+          channel: z.string(),
+        }),
+      )
+      .max(3)
+      .default([]),
     /** Page that builds a disc image from the player's own files, in the browser. */
     onlineBuilder: z.url().optional(),
     /** Optional image in /public. Without one, a title card is drawn. */
