@@ -23,8 +23,9 @@ const { Content } = await render(port);
     {p.image && <img src={p.image} alt={`Screenshot of ${p.title}`} />}
     <div class="actions">
       {p.website && <a class="button" href={p.website}>Website</a>}
+      {p.video && <a class:list={['button', { alt: p.website }]} href={p.video}>Watch video</a>}
       {p.onlineBuilder && <a class="button" href={p.onlineBuilder}>Online Builder</a>}
-      {p.source && <a class:list={['button', { alt: p.website }]} href={p.source}>Source code</a>}
+      {p.source && <a class:list={['button', { alt: p.website || p.video }]} href={p.source}>Source code</a>}
     </div>
     <dl>
       <dt>Last updated</dt>
@@ -33,13 +34,16 @@ const { Content } = await render(port);
       <dd>{p.status}</dd>
       <dt>Game</dt>
       <dd>{p.game}</dd>
-      <dt>Ported from</dt>
-      <dd>{p.platform}</dd>
+      {p.platform && <><dt>Ported from</dt><dd>{p.platform}</dd></>}
       <dt>By</dt>
       <dd>{p.authors.join(', ')}</dd>
       {p.basedOn && <><dt>Based on</dt><dd>{p.basedOn}</dd></>}
-      <dt>Game files</dt>
-      <dd>{p.ownFiles ? 'Bring your own copy of the game' : 'Not required'}</dd>
+      {p.ownFiles !== undefined && (
+        <>
+          <dt>Game files</dt>
+          <dd>{p.ownFiles ? 'Bring your own copy of the game' : 'Not required'}</dd>
+        </>
+      )}
     </dl>
     <Content />
     <p><a href="/ports/">&laquo; All ports</a></p>

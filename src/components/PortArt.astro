@@ -13,7 +13,7 @@ const hue = [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
     <img class="art" src={data.image} alt="" loading="lazy" />
   ) : (
     <div class="art card" style={`--h:${hue}`} aria-hidden="true">
-      <span class="from">{data.platform}</span>
+      <span class="from">{data.platform ?? ''}</span>
       <strong>{data.title}</strong>
       <span class="to">Dreamcast</span>
     </div>

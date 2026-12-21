@@ -21,20 +21,23 @@ title: My Port
 description: One sentence for the card.
 updated: 2026-12-21        # last commit or release; sets the order
 game: The Original Game
-platform: Nintendo 64      # platform of the version it is ported from
+platform: Nintendo 64      # optional, platform of the version it is ported from
 authors: [someone]
 stage: released            # or upcoming: nothing for players to try yet
 status: Playable
 basedOn: some decompilation # optional
-ownFiles: true             # needs the player's own game files
+ownFiles: true             # optional, needs the player's own game files
 source: https://github.com/someone/my-port # optional
 website: https://example.com # optional
+video: https://example.com/video # optional
 onlineBuilder: https://example.com/build # optional, builds a disc image in the browser
 image: /images/my-port.jpg # optional, in public/images; otherwise a title card is drawn
 ---
 
 Longer description.
 ```
+
+Leave out what the author has not said, rather than guessing.
 
 The home page shows the 5 most recently updated released ports and the 2 most recently updated upcoming ones. When a port gets an update, change its `updated` date.
 
