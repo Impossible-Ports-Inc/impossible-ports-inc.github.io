@@ -4,15 +4,23 @@ interface Props {
   port: CollectionEntry<'ports'>;
 }
 const { id, data } = Astro.props.port;
-// A stable hue per port, so every drawn title card looks different.
-const hue = [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+// Drawn title cards take one of these pairs from the logo, always the same one per port.
+const colors = [
+  ['#862d06', '#f6530c'],
+  ['#2a3372', '#667af2'],
+  ['#561d04', '#f6a784'],
+  ['#1f2656', '#8998f2'],
+  ['#2a3372', '#f6530c'],
+  ['#561d04', '#667af2'],
+];
+const [dark, light] = colors[[...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 9973, 7) % colors.length];
 ---
 
 {
   data.image ? (
     <img class="art" src={data.image} alt="" loading="lazy" />
   ) : (
-    <div class="art card" style={`--h:${hue}`} aria-hidden="true">
+    <div class="art card" style={`--dark:${dark};--light:${light}`} aria-hidden="true">
       <span class="from">{data.platform ?? ''}</span>
       <strong>{data.title}</strong>
       <span class="to">Dreamcast</span>
@@ -35,9 +43,9 @@ const hue = [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
     justify-content: space-between;
     background:
       repeating-linear-gradient(0deg, rgb(0 0 0 / 0.22) 0 2px, transparent 2px 4px),
-      radial-gradient(circle at 85% 110%, hsl(var(--h) 85% 48%), transparent 62%),
-      linear-gradient(160deg, hsl(calc(var(--h) + 45) 60% 14%), hsl(var(--h) 65% 24%));
-    color: #fff;
+      radial-gradient(circle at 90% 115%, var(--light), transparent 60%),
+      linear-gradient(160deg, #000, var(--dark));
+    color: var(--white);
     text-shadow: 0 2px 4px #000;
   }
   .card strong {

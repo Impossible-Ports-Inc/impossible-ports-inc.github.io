@@ -7,6 +7,7 @@ npm install
 npm run dev      # local preview
 npm test         # search tests
 npm run build    # type check and build into dist/
+npm run previews # render link preview images into dist/og/, after a build (needs Chrome)
 ```
 
 Pushing to `main` builds and deploys the site with GitHub Actions. Pull requests are built, not deployed.
@@ -23,7 +24,7 @@ updated: 2026-12-21        # last commit or release; sets the order
 game: The Original Game
 platform: Nintendo 64      # optional, platform of the version it is ported from
 authors: [someone]
-stage: released            # or upcoming: nothing for players to try yet
+stage: released            # or upcoming: announced, or still early in development
 status: Playable
 basedOn: some decompilation # optional
 ownFiles: true             # optional, needs the player's own game files

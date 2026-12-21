@@ -1,42 +1,45 @@
-/* Layout follows skmp.dev; colours, type and trimmings follow dca3.net. */
+/* Layout follows skmp.dev, the look follows dca3.net, the colours come from the logo. */
 :root {
   color-scheme: dark;
-  --gold: #dfa539;
-  --gold-soft: #c9b26b;
-  --pink: #fe96e1;
-  --blue: #3b6cf0;
-  --sky: #5fc3f5;
-  --panel: #161616;
-  --panel-edge: #303030;
-  --muted: #a9a9a9;
+  --orange: #f6530c;
+  --peach: #f6a784;
+  --blue: #8998f2;
+  --white: #eeefef;
+  --panel: #1a0e09;
+  --panel-edge: #561d04;
+  --muted: #cbb9b1;
   --slab: 'Alfa Slab One', 'Rockwell', serif;
-  --bar: linear-gradient(90deg, #dfa539, #c2410c 30%, #2f5fe0 75%, #5fc3f5);
+  --bar: linear-gradient(
+    90deg,
+    var(--orange) 40%, var(--peach) 40% 55%, #f1ddd5 55% 67%,
+    #c4caee 67% 78%, var(--blue) 78% 89%, #667af2 89%
+  );
 }
 [hidden] {
   display: none !important;
 }
 html {
-  scrollbar-color: var(--gold) #0d0f13;
+  scrollbar-color: var(--orange) #000;
 }
 body {
   margin: 0;
   background: #000;
-  color: #fff;
+  color: var(--white);
   font: 16px/1.6 Verdana, Arial, Helvetica, sans-serif;
   overflow-wrap: break-word;
   cursor: url('/images/cursor.png'), default;
 }
 a,
 summary {
-  color: var(--gold);
+  color: var(--orange);
   font-weight: bold;
   cursor: url('/images/cursor-selected.png'), pointer;
 }
 a:hover {
-  color: #fff;
+  color: var(--white);
 }
 :focus-visible {
-  outline: 3px solid var(--sky);
+  outline: 3px solid var(--blue);
   outline-offset: 3px;
 }
 main {
@@ -67,7 +70,7 @@ img {
   height: auto;
 }
 code {
-  background: #262626;
+  background: #3a1605;
   padding: 0.1em 0.35em;
 }
 .muted {
@@ -99,20 +102,20 @@ section + section {
 .button {
   display: inline-block;
   padding: 0.6rem 1.1rem;
-  background: var(--gold);
+  background: var(--orange);
   color: #000;
   text-decoration: none;
 }
 .button:hover {
-  background: #fff;
+  background: var(--white);
   color: #000;
 }
 .button.alt {
-  background: #262626;
-  color: #fff;
+  background: #3a1605;
+  color: var(--white);
 }
 .button.alt:hover {
-  background: #fff;
+  background: var(--white);
   color: #000;
 }
 .actions {
@@ -124,7 +127,7 @@ section + section {
 .badge {
   display: inline-block;
   padding: 0.1rem 0.5rem;
-  background: var(--pink);
+  background: var(--blue);
   color: #000;
   font-size: 0.75rem;
   font-weight: bold;

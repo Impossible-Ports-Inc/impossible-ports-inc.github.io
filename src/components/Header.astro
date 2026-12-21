@@ -47,10 +47,10 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
     align-items: center;
     gap: 0.75rem;
     font: 1.35rem/1.2 var(--slab);
-    color: #fff;
+    color: var(--white);
   }
   .logo span {
-    color: var(--gold-soft);
+    color: var(--orange);
   }
   .links {
     display: flex;
@@ -62,7 +62,7 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
     padding: 0.5rem 0.7rem;
   }
   .links a[aria-current] {
-    background: var(--gold);
+    background: var(--orange);
     color: #000;
   }
   .bar {
