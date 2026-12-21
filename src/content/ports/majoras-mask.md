@@ -1,7 +1,7 @@
 ---
 title: "Majora's Mask"
 description: "The three-day cycle, compiled for the Dreamcast."
-updated: 2026-12-19
+updated: 2026-12-16
 game: "The Legend of Zelda: Majora's Mask"
 platform: "Nintendo 64"
 authors: ["EvilFrenchie"]
