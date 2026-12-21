@@ -10,6 +10,13 @@ status: "Whole game works, according to the project; some heavy scenes run below
 ownFiles: true
 basedOn: "SlickAmogus's sh1pc and the Silent Hill decompilation"
 source: "https://github.com/pedrobatistalopes/silent-hill-dreamcast"
+youtube:
+  - url: https://www.youtube.com/watch?v=sVgyQijaNpU
+    title: "SILENT HILL no Sega Dreamcast 🔥  Novo port já disponível!"
+    channel: "Dreamcast Nostalgia"
+  - url: https://www.youtube.com/watch?v=6ZRIQ8RZSf4
+    title: "O PORT DOS SONHOS! Silent Hill rodando no Dreamcast com Dublagem PT-BR!"
+    channel: "Resident Dih"
 image: /images/ports/silent-hill.jpg
 imageCredit:
   name: SNAkE KIMBO
