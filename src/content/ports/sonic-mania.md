@@ -10,6 +10,16 @@ status: "No packaged release; build it from source"
 ownFiles: true
 basedOn: "The RSDKModding Sonic Mania decompilation"
 source: "https://github.com/michael-fadely/Sonic-Mania-Decompilation"
+youtube:
+  - url: https://www.youtube.com/watch?v=SaCHqSyPLEA
+    title: "Sonic Mania Sega Dreamcast Port - Prerelease Teaser"
+    channel: "Falco Girgis"
+  - url: https://www.youtube.com/watch?v=jVeD7g7sG88
+    title: "Sonic Mania (Dreamcast vs PC) Real Hardware Comparison"
+    channel: "VCDECIDE"
+  - url: https://www.youtube.com/watch?v=lKAE1dZZGlA
+    title: "Sonic Mania on Sega Dreamcast ... It Just Feels Right"
+    channel: "The SEGAGuys"
 image: /images/ports/sonic-mania.jpg
 imageCredit:
   name: Falco Girgis
