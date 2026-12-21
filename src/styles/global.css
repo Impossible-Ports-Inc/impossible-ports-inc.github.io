@@ -19,6 +19,8 @@
   display: none !important;
 }
 html {
+  /* Always there, so the page does not shift when filtering makes it short. */
+  overflow-y: scroll;
   scrollbar-color: var(--orange) #000;
 }
 body {
