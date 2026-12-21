@@ -10,6 +10,10 @@ status: "In active development; build it from source"
 ownFiles: true
 basedOn: "The Diddy Kong Racing decompilation"
 source: "https://github.com/Bruceleeto/Diddy-Kong-Racing"
+image: /images/ports/diddy-kong-racing.jpg
+imageCredit:
+  name: Bruceleeto
+  url: https://github.com/Bruceleeto/Diddy-Kong-Racing
 ---
 
 Built from the Nintendo 64 decompilation. It targets 60 fps with anti-aliasing, which is left off on a few heavy maps. The build converts the assets from your own ROM.
