@@ -1,7 +1,7 @@
 ---
 title: "Silent Hill"
 description: "Back to the fog, at 640x480."
-updated: 2026-12-04
+updated: 2026-12-03
 game: "Silent Hill"
 platform: "PlayStation"
 authors: ["pedrobatistalopes"]
