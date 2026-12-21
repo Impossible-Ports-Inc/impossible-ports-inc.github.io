@@ -12,6 +12,16 @@ ownFiles: true
 source: https://github.com/Impossible-Ports-Inc/dca3-game
 website: https://dca3.net/miami/
 onlineBuilder: https://skmp.dev/dca3-repack/miami/
+youtube:
+  - url: https://www.youtube.com/watch?v=i8Z6dxwZYog
+    title: "Grand Theft Auto: Vice City - Sega Dreamcast GAINZ"
+    channel: "Falco Girgis"
+  - url: https://www.youtube.com/watch?v=MgbNdaEk-Ks
+    title: "GTA Vice City (Dreamcast vs PlayStation 2) Real Hardware Comparison"
+    channel: "VCDECIDE"
+  - url: https://www.youtube.com/watch?v=ZISFbnBUj9A
+    title: "Grand Theft Auto: Vice City Ported to Dreamcast! A WIP Preview and It's AMAZING"
+    channel: "Video Game Esoterica"
 image: /images/dca3-miami.gif
 ---
 
