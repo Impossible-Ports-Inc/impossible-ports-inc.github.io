@@ -1,7 +1,7 @@
 ---
 title: "Ocarina of Time"
 description: "Hyrule, drawn by the PowerVR."
-updated: 2026-09-11
+updated: 2026-09-04
 game: "The Legend of Zelda: Ocarina of Time"
 platform: "GameCube"
 authors: ["Bruce", "jnmartin84"]
