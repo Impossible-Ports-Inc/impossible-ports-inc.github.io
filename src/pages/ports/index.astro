@@ -6,11 +6,11 @@ import { getPorts } from '../../lib';
 import { buildIndex } from '../../search';
 
 const ports = await getPorts();
-const platforms = [...new Set(ports.map((port) => port.data.platform))].sort();
+const platforms = [...new Set(ports.flatMap((port) => port.data.platform ?? []))].sort();
 const index = ({ data, body }: (typeof ports)[number]) =>
   JSON.stringify(
     buildIndex(
-      [data.title, data.game, data.platform],
+      [data.title, data.game, data.platform ?? ''],
       [data.description, data.status, data.basedOn ?? '', ...data.authors, body ?? ''],
     ),
   );
