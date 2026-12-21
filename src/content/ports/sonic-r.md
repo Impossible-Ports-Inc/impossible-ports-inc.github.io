@@ -12,6 +12,10 @@ basedOn: "The author's own decompilation of the PC version"
 source: "https://github.com/jnmartin84/sonic-r"
 website: "https://github.com/jnmartin84/sonic-r/blob/main/docs/dreamcast.md"
 onlineBuilder: "https://colab.research.google.com/drive/1Ss1Dzn1lDjZirpeqZ1F9pikTpFTlNXHA"
+image: /images/ports/sonic-r.jpg
+imageCredit:
+  name: jnmartin84
+  url: https://github.com/jnmartin84/sonic-r
 ---
 
 A portable C reimplementation of Sonic R that runs on the Dreamcast as well as Windows, macOS and Linux. The Dreamcast version saves to the VMU and has split screen for up to four players.
