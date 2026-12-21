@@ -16,6 +16,7 @@ const links = [
       <img src="/images/discord.gif" width="88" height="31" alt="Join us on Discord" />
     </a>
   </p>
+  <p class="views" id="views">Page views <span></span></p>
   <p>
     {
       links.map(([label, href], i) => (
@@ -35,6 +36,20 @@ const links = [
   </p>
 </footer>
 
+<script>
+  // Counted by https://abacus.jasoncameron.dev, only on the live site.
+  const views = document.getElementById('views')!;
+  if (location.hostname === 'impossibleports.org') {
+    fetch('https://abacus.jasoncameron.dev/hit/impossibleports.org/page-views', { referrerPolicy: 'no-referrer' })
+      .then((response) => (response.ok ? response.json() : Promise.reject(response.status)))
+      .then(({ value }: { value: number }) => {
+        views.querySelector('span')!.textContent = String(value).padStart(6, '0');
+        views.classList.add('loaded');
+      })
+      .catch(() => {}); // Without a count, the counter stays hidden.
+  }
+</script>
+
 <style>
   footer {
     max-width: 960px;
@@ -42,6 +57,22 @@ const links = [
     padding: 0 1rem 3rem;
     text-align: center;
     font-size: 0.85rem;
+  }
+  /* Takes up its space from the start, so nothing moves when the count arrives. */
+  .views {
+    visibility: hidden;
+  }
+  .views.loaded {
+    visibility: visible;
+  }
+  .views span {
+    margin-left: 0.3rem;
+    padding: 0.15rem 0.25rem 0.15rem 0.45rem;
+    background: var(--panel);
+    border: 1px solid var(--panel-edge);
+    color: var(--orange);
+    font: bold 1rem/1 monospace;
+    letter-spacing: 0.2rem;
   }
   .bar {
     height: 8px;
