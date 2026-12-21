@@ -1,7 +1,7 @@
 ---
 title: "Half-Life (Xash3D)"
 description: "The Half-Life compatible Xash3D engine, with online play."
-updated: 2026-08-22
+updated: 2024-09-08
 game: "Half-Life"
 platform: "PC"
 authors: ["maximqaxd"]
