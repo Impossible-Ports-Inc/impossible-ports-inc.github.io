@@ -9,6 +9,10 @@ stage: "upcoming"
 status: "In development, no release date"
 video: "https://www.youtube.com/watch?v=QVhoAiHPs5E"
 website: "https://www.youtube.com/@DCRSDK"
+image: /images/ports/sonic-3-and-knuckles.jpg
+imageCredit:
+  name: DCRSDK
+  url: https://www.youtube.com/watch?v=QVhoAiHPs5E
 ---
 
 From the developer of the Sonic CD and Sonic 2 ports, aiming for the original experience.
