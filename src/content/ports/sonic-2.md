@@ -1,7 +1,7 @@
 ---
 title: "Sonic the Hedgehog 2"
 description: "The 2013 version of Sonic 2, at a locked 60 fps."
-updated: 2026-11-23
+updated: 2026-11-24
 game: "Sonic the Hedgehog 2 (2013)"
 platform: "Mobile"
 authors: ["DCRSDK"]
