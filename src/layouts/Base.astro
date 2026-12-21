@@ -51,6 +51,7 @@ const previewAlt = `Preview of the page "${title ?? SITE_TITLE}"`;
     <meta property="og:image:alt" content={previewAlt} />
     {published && <meta property="article:published_time" content={published.toISOString()} />}
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@impossibleports" />
     <meta name="twitter:title" content={title ?? SITE_TITLE} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={preview} />

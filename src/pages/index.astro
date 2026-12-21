@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
 import NewsCard from '../components/NewsCard.astro';
 import PortCard from '../components/PortCard.astro';
-import { HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, SITE_DESCRIPTION, SITE_TAGLINE } from '../consts';
+import { HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE } from '../consts';
 import { getNews, getPorts } from '../lib';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
@@ -20,6 +20,9 @@ const groups = [
     <h1><span>Impossible</span> Ports Inc</h1>
     <p class="tagline">{SITE_TAGLINE}</p>
     <p>{SITE_DESCRIPTION}</p>
+    <p class="social">
+      <a href={LINKS.discord}>Discord</a> | <a href={LINKS.x}>X</a> | <a href={LINKS.github}>GitHub</a>
+    </p>
   </section>
 
   <section>
@@ -71,6 +74,9 @@ const groups = [
   }
   .hero p {
     margin: 0;
+  }
+  .hero .social {
+    margin-top: 0.75rem;
   }
   .hero .tagline {
     margin-bottom: 0.75rem;
