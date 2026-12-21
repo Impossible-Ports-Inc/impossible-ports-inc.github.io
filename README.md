@@ -20,7 +20,7 @@ One Markdown file per port in `src/content/ports/`; the file name becomes the UR
 ---
 title: My Port
 description: One sentence for the card.
-updated: 2026-12-21        # last commit or release; sets the order
+updated: 2026-12-21        # latest release, not last commit; sets the order
 game: The Original Game
 platform: Nintendo 64      # optional, platform of the version it is ported from
 authors: [someone]
@@ -40,7 +40,7 @@ Longer description.
 
 Leave out what the author has not said, rather than guessing.
 
-The home page shows the 5 most recently updated released ports and the 2 most recently updated upcoming ones. When a port gets an update, change its `updated` date.
+The home page shows the 5 most recently updated released ports and the 2 most recently updated upcoming ones. The list tracks releases, not code drops: change `updated` when a port gets a new release, not when its repository changes. For an upcoming port, use the date of the author's latest announcement.
 
 ## Add a news entry
 
