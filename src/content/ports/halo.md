@@ -10,6 +10,10 @@ status: "Early development"
 ownFiles: true
 basedOn: "JackTulli's halo-64 and the Halo decompilation"
 source: "https://github.com/ZagTheWag-dev/halo-dreamcast"
+image: /images/ports/halo.jpg
+imageCredit:
+  name: ZagTheWag-dev
+  url: https://github.com/ZagTheWag-dev/halo-dreamcast
 ---
 
 Has the Xbox menus, Blood Gulch multiplayer with bots for up to four players, and part of the campaign level "Halo". Scripts and cutscenes are still missing.
