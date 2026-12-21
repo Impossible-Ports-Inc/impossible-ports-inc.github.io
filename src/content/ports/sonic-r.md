@@ -1,0 +1,17 @@
+---
+title: "Sonic R"
+description: "Traveller's Tales' foot racer, rebuilt from the 1998 PC version."
+updated: 2026-12-16
+game: "Sonic R"
+platform: "PC"
+authors: ["jnmartin84"]
+stage: "released"
+status: "Released"
+ownFiles: true
+basedOn: "The author's own decompilation of the PC version"
+source: "https://github.com/jnmartin84/sonic-r"
+website: "https://github.com/jnmartin84/sonic-r/blob/main/docs/dreamcast.md"
+onlineBuilder: "https://colab.research.google.com/drive/1Ss1Dzn1lDjZirpeqZ1F9pikTpFTlNXHA"
+---
+
+A portable C reimplementation of Sonic R that runs on the Dreamcast as well as Windows, macOS and Linux. The Dreamcast version saves to the VMU and has split screen for up to four players.
