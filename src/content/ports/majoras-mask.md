@@ -10,6 +10,10 @@ status: "In active development; build it from source"
 ownFiles: true
 basedOn: "The ZeldaRET Majora's Mask decompilation; platform layer started from the Ocarina of Time port"
 source: "https://github.com/EvilFrenchie/mm-dc"
+image: /images/ports/majoras-mask.jpg
+imageCredit:
+  name: Evil Frenchie
+  url: https://www.youtube.com/watch?v=QKyVEn4Rf8A
 ---
 
 A native port that draws the Nintendo 64 display lists on the PowerVR and plays audio on the AICA. Saves go to the VMU.
