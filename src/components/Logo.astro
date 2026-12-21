@@ -1,0 +1,17 @@
+---
+interface Props {
+  size: number;
+}
+const { size } = Astro.props;
+---
+
+<picture>
+  <source srcset="/images/logo.png" media="(prefers-reduced-motion: reduce)" />
+  <img src="/images/logo.gif" width={size} height={size} alt="" />
+</picture>
+
+<style>
+  img {
+    display: block;
+  }
+</style>
