@@ -10,6 +10,13 @@ status: "Build it from source"
 ownFiles: true
 basedOn: "QuakeSpasm"
 source: "https://github.com/maximqaxd/quakespasm"
+youtube:
+  - url: https://www.youtube.com/watch?v=HYjI3-_-NK0
+    title: "Quakespasm DC"
+    channel: "maximqad"
+  - url: https://www.youtube.com/watch?v=KbG2e0lbVbI
+    title: "Dreamcast | QuakeSpasm | Online Multiplayer | BBA"
+    channel: "CHAP3L"
 image: /images/ports/quakespasm.jpg
 imageCredit:
   name: maximqaxd
