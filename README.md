@@ -1,6 +1,6 @@
 # impossible-ports-inc.github.io
 
-The [Impossible Ports Inc](https://impossible-ports-inc.github.io) website, built with [Astro](https://astro.build).
+The [Impossible Ports Inc](https://impossibleports.org) website, built with [Astro](https://astro.build).
 
 ```sh
 npm install
