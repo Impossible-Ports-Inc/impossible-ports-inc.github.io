@@ -16,6 +16,8 @@ Pushing to `main` builds and deploys the site with GitHub Actions. Pull requests
 
 One Markdown file per port in `src/content/ports/`; the file name becomes the URL. Please open one PR per port.
 
+We do not list ports based on leaked source code. Decompilations, open-source engines and original code are fine.
+
 ```md
 ---
 title: My Port
