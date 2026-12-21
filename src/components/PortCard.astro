@@ -1,0 +1,17 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Card from './Card.astro';
+import FormattedDate from './FormattedDate.astro';
+import PortArt from './PortArt.astro';
+interface Props {
+  port: CollectionEntry<'ports'>;
+}
+const { port } = Astro.props;
+---
+
+<Card href={`/ports/${port.id}/`} title={port.data.title}>
+  <PortArt slot="art" port={port} />
+  {port.data.stage === 'upcoming' && <span class="badge">Upcoming</span>}
+  <p class="muted">Updated <FormattedDate date={port.data.updated} /></p>
+  <p>{port.data.description}</p>
+</Card>

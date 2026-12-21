@@ -1,0 +1,51 @@
+---
+import { LINKS } from '../consts';
+const links = [
+  ['dca3.net', LINKS.dca3],
+  ['DCA3 Liberty', LINKS.liberty],
+  ['DCA3 Miami', LINKS.miami],
+  ['Online Builder', LINKS.builder],
+  ['GitHub', LINKS.github],
+  ['RSS', '/rss.xml'],
+];
+---
+
+<footer>
+  <div class="bar"></div>
+  <p>
+    <a href={LINKS.discord}>
+      <img src="/images/discord.gif" width="88" height="31" alt="Join us on Discord" />
+    </a>
+  </p>
+  <p>
+    {
+      links.map(([label, href], i) => (
+        <>
+          {i > 0 && ' | '}
+          <a href={href}>{label}</a>
+        </>
+      ))
+    }
+  </p>
+  <p class="muted">
+    Made with love for the Dreamcast community.<br />
+    Impossible Ports Inc is an independent community, not affiliated with or endorsed by Sega,
+    Rockstar Games, Take-Two Interactive or any other rights holder. All trademarks belong to their
+    owners. We do not encourage piracy: use game files that you are entitled to use.
+  </p>
+</footer>
+
+<style>
+  footer {
+    max-width: 960px;
+    margin: auto;
+    padding: 0 1rem 3rem;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+  .bar {
+    height: 8px;
+    margin-bottom: 1.5rem;
+    background: var(--bar);
+  }
+</style>

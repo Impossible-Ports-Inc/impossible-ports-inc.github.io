@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import { getNews } from '../../lib';
+const news = await getNews();
+---
+
+<Base title="News" description="News from Impossible Ports Inc and the Dreamcast porting community.">
+  <h1>News</h1>
+  <p class="section-sub">What the community has been up to</p>
+  {news.length === 0 && <p>Nothing here yet.</p>}
+  <ul class="grid">{news.map((post) => <NewsCard post={post} />)}</ul>
+</Base>

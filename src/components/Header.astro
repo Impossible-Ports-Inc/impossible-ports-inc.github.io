@@ -1,0 +1,78 @@
+---
+import { LINKS } from '../consts';
+const nav = [
+  ['Home', '/'],
+  ['News', '/news/'],
+  ['Dreamcast Ports', '/ports/'],
+  ['Online Builder', LINKS.builder],
+];
+const path = Astro.url.pathname;
+const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+
+<header>
+  <nav aria-label="Main">
+    <a class="logo" href="/" aria-label="Impossible Ports Inc home">
+      <span>impossible</span> ports inc
+    </a>
+    <div class="links">
+      {
+        nav.map(([label, href]) => (
+          <a href={href} aria-current={active(href) ? 'page' : undefined}>
+            {label}
+          </a>
+        ))
+      }
+    </div>
+  </nav>
+  <div class="bar"></div>
+</header>
+
+<style>
+  nav {
+    max-width: 960px;
+    margin: auto;
+    padding: 0.75rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.5rem;
+  }
+  nav a {
+    text-decoration: none;
+  }
+  .logo {
+    font: 1.35rem/1.2 var(--slab);
+    color: #fff;
+  }
+  .logo span {
+    color: var(--gold-soft);
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    font-size: 0.9rem;
+  }
+  .links a {
+    padding: 0.5rem 0.7rem;
+  }
+  .links a[aria-current] {
+    background: var(--gold);
+    color: #000;
+  }
+  .bar {
+    height: 8px;
+    background: var(--bar);
+  }
+  @media (max-width: 480px) {
+    .links a {
+      padding: 0.45rem 0.4rem;
+      font-size: 0.8rem;
+    }
+    .links {
+      gap: 0;
+    }
+  }
+</style>

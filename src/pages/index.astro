@@ -1,0 +1,131 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsCard from '../components/NewsCard.astro';
+import PortCard from '../components/PortCard.astro';
+import { HOME_NEWS_COUNT, HOME_PORTS_COUNT, LINKS, SITE_DESCRIPTION } from '../consts';
+import { getNews, getPorts } from '../lib';
+
+const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
+const allPorts = await getPorts();
+const ports = allPorts.slice(0, HOME_PORTS_COUNT);
+---
+
+<Base>
+  <section class="hero">
+    <h1><span>Impossible</span> Ports Inc</h1>
+    <p>{SITE_DESCRIPTION}</p>
+  </section>
+
+  <section class="dca3" aria-label="DCA3">
+    <a class="swap" href={LINKS.liberty}>
+      <img src="/images/dca3_liberty.gif" width="210" height="60" alt="DCA3 Liberty" />
+      <img src="/images/dca3_liberty_selected.gif" width="210" height="60" alt="" />
+    </a>
+    <a class="swap" href={LINKS.miami}>
+      <img src="/images/dca3_miami.gif" width="210" height="60" alt="DCA3 Miami" />
+      <img src="/images/dca3_miami_selected.gif" width="210" height="60" alt="" />
+    </a>
+    <a class="builder" href={LINKS.builder}>
+      <strong>Online Builder</strong>
+      <span>Make your DCA3 disc in the browser</span>
+    </a>
+  </section>
+
+  <section>
+    <h2>News</h2>
+    <p class="section-sub">What the community has been up to</p>
+    {news.length === 0 && <p>Nothing here yet.</p>}
+    <ul class="grid">{news.map((post) => <NewsCard post={post} />)}</ul>
+    <p><a href="/news/">All news &raquo;</a></p>
+  </section>
+
+  <section>
+    <h2>Dreamcast Ports</h2>
+    <p class="section-sub">Most recently updated first</p>
+    <ul class="grid">
+      {ports.map((port) => <PortCard port={port} />)}
+      <li class="all">
+        <a href="/ports/">
+          <strong>Show all</strong>
+          <span>{allPorts.length} {allPorts.length === 1 ? 'port' : 'ports'} &raquo;</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    text-align: center;
+  }
+  .hero span {
+    color: var(--gold-soft);
+  }
+  .hero p {
+    margin: 0;
+  }
+  .dca3 {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  .swap,
+  .builder {
+    width: 210px;
+    height: 60px;
+  }
+  .swap img {
+    display: block;
+  }
+  .swap img + img,
+  .swap:hover img:first-child,
+  .swap:focus-visible img:first-child {
+    display: none;
+  }
+  .swap:hover img + img,
+  .swap:focus-visible img + img {
+    display: block;
+  }
+  .builder {
+    box-sizing: border-box;
+    padding: 0 0.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(120deg, #0b1d52, #2f5fe0);
+    color: #fff;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .builder strong {
+    font: 1.1rem/1.2 var(--slab);
+  }
+  .builder span {
+    font-size: 0.62rem;
+    font-weight: 400;
+  }
+  .builder:hover {
+    background: var(--gold);
+    color: #000;
+  }
+  .all a {
+    box-sizing: border-box;
+    height: 100%;
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed var(--gold);
+    text-decoration: none;
+  }
+  .all strong {
+    font: 1.6rem/1.2 var(--slab);
+  }
+  .all a:hover {
+    background: var(--gold);
+    color: #000;
+  }
+</style>
