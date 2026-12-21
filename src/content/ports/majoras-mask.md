@@ -10,6 +10,10 @@ status: "In active development; build it from source"
 ownFiles: true
 basedOn: "The ZeldaRET Majora's Mask decompilation; platform layer started from the Ocarina of Time port"
 source: "https://github.com/EvilFrenchie/mm-dc"
+youtube:
+  - url: https://www.youtube.com/watch?v=QKyVEn4Rf8A
+    title: "Majora's Mask on the Sega Dreamcast"
+    channel: "Evil Frenchie"
 image: /images/ports/majoras-mask.jpg
 imageCredit:
   name: Evil Frenchie
