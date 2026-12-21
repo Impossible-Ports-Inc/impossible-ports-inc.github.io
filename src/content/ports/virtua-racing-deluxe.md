@@ -7,8 +7,11 @@ platform: "Sega 32X"
 authors: ["carnagegod"]
 stage: "upcoming"
 status: "First beta shown, not released yet"
-video: "https://www.youtube.com/watch?v=yirXzLG6l48"
 website: "https://www.youtube.com/@carnagegod"
+youtube:
+  - url: https://www.youtube.com/watch?v=yirXzLG6l48
+    title: "First look: My Virtua Racing Deluxe Dreamcast Port"
+    channel: "carnagegod's RETRO AND STUFF"
 image: /images/ports/virtua-racing-deluxe.jpg
 imageCredit:
   name: carnagegod
