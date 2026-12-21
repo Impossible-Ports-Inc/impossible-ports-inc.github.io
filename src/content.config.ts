@@ -37,6 +37,8 @@ const ports = defineCollection({
     onlineBuilder: z.url().optional(),
     /** Optional image in /public. Without one, a title card is drawn. */
     image: z.string().optional(),
+    /** Who made the image, and the page it comes from. */
+    imageCredit: z.object({ name: z.string(), url: z.url() }).optional(),
   }),
 });
 
