@@ -1,7 +1,7 @@
 ---
 title: DCA3 Liberty
 description: "Grand Theft Auto III on the Dreamcast, made by The Gang."
-updated: 2026-11-14
+updated: 2025-04-01
 game: "Grand Theft Auto III"
 platform: PC
 authors: [skmp, The Gang]
