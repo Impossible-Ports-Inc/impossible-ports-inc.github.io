@@ -3,30 +3,160 @@ import Base from '../../layouts/Base.astro';
 import PortCard from '../../components/PortCard.astro';
 import { LINKS } from '../../consts';
 import { getPorts } from '../../lib';
+import { buildIndex } from '../../search';
+
 const ports = await getPorts();
-const groups = [
-  { title: 'Released', ports: ports.filter((p) => p.data.stage === 'released') },
-  { title: 'Upcoming', ports: ports.filter((p) => p.data.stage === 'upcoming') },
-].filter((group) => group.ports.length > 0);
+const platforms = [...new Set(ports.map((port) => port.data.platform))].sort();
+const index = ({ data, body }: (typeof ports)[number]) =>
+  JSON.stringify(
+    buildIndex(
+      [data.title, data.game, data.platform],
+      [data.description, data.status, data.basedOn ?? '', ...data.authors, body ?? ''],
+    ),
+  );
 ---
 
-<Base title="Dreamcast Ports" description="Impossible homebrew ports for the Sega Dreamcast, newest updates first.">
+<Base title="Dreamcast Ports" description="Impossible homebrew ports for the Sega Dreamcast, released and upcoming.">
   <h1>Dreamcast Ports</h1>
-  <p class="section-sub">{ports.length} {ports.length === 1 ? 'port' : 'ports'}, most recently updated first</p>
-  {
-    groups.map((group) => (
-      <section>
-        <h2>{group.title}</h2>
-        <ul class="grid">
-          {group.ports.map((port) => (
-            <PortCard port={port} />
-          ))}
-        </ul>
-      </section>
-    ))
-  }
+  <form id="filters" role="search" hidden>
+    <label class="wide">
+      Search
+      <input type="search" name="q" placeholder="Name, text or initials, like gta" autocomplete="off" />
+    </label>
+    <label>
+      Show
+      <select name="stage">
+        <option value="">All ports</option>
+        <option value="released">Released</option>
+        <option value="upcoming">Upcoming</option>
+      </select>
+    </label>
+    <label>
+      Ported from
+      <select name="platform">
+        <option value="">Any platform</option>
+        {platforms.map((platform) => <option>{platform}</option>)}
+      </select>
+    </label>
+    <label>
+      Sort by
+      <select name="sort">
+        <option value="">Last updated</option>
+        <option value="oldest">Oldest update</option>
+        <option value="name">Name</option>
+      </select>
+    </label>
+  </form>
+  <p class="muted" id="count" role="status">{ports.length} {ports.length === 1 ? 'port' : 'ports'}</p>
+  <ul class="grid" id="ports">
+    {
+      ports.map((port) => (
+        <PortCard
+          port={port}
+          showStage
+          data-name={port.data.title}
+          data-stage={port.data.stage}
+          data-platform={port.data.platform}
+          data-index={index(port)}
+        />
+      ))
+    }
+  </ul>
   <p>
     Listed ports belong to their own authors; being listed here does not make them Impossible Ports
     Inc projects. Missing one, or is something wrong? <a href={LINKS.discord}>Tell us on Discord</a>.
   </p>
 </Base>
+
+<script>
+  import { matches, type Index } from '../../search';
+
+  const form = document.querySelector<HTMLFormElement>('#filters')!;
+  const list = document.querySelector<HTMLUListElement>('#ports')!;
+  const count = document.querySelector('#count')!;
+  const fields = ['q', 'stage', 'platform', 'sort'] as const;
+  const field = (name: string) =>
+    form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
+
+  // The page is built with the most recently updated port first.
+  const cards = [...list.children].map((element, position) => {
+    const { name = '', stage, platform, index } = (element as HTMLElement).dataset;
+    return { element: element as HTMLElement, position, name, stage, platform, index: JSON.parse(index!) as Index };
+  });
+
+  const orders: Record<string, (a: (typeof cards)[number], b: (typeof cards)[number]) => number> = {
+    '': (a, b) => a.position - b.position,
+    oldest: (a, b) => b.position - a.position,
+    name: (a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }),
+  };
+
+  function update() {
+    const [q, stage, platform, sort] = fields.map((name) => field(name).value);
+    let shown = 0;
+    for (const card of cards) {
+      const visible =
+        (!stage || card.stage === stage) &&
+        (!platform || card.platform === platform) &&
+        matches(q, card.index);
+      card.element.hidden = !visible;
+      if (visible) shown++;
+    }
+    list.append(...[...cards].sort(orders[sort]).map((card) => card.element));
+    count.textContent = shown ? `${shown} ${shown === 1 ? 'port' : 'ports'}` : 'No ports match.';
+  }
+
+  // Filters live in the address, so a filtered list can be linked to.
+  function save() {
+    const params = new URLSearchParams();
+    for (const name of fields) if (field(name).value) params.set(name, field(name).value);
+    const query = params.toString();
+    history.replaceState(null, '', query ? `?${query}` : location.pathname);
+  }
+
+  const params = new URLSearchParams(location.search);
+  for (const name of fields) {
+    const input = field(name);
+    input.value = params.get(name) ?? '';
+    if (input instanceof HTMLSelectElement && input.selectedIndex < 0) input.value = '';
+  }
+  form.addEventListener('input', () => {
+    update();
+    save();
+  });
+  form.addEventListener('submit', (event) => event.preventDefault());
+  form.hidden = false;
+  update();
+</script>
+
+<style>
+  form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1rem 0;
+  }
+  label {
+    flex: 1 1 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--gold);
+  }
+  .wide {
+    flex: 2 1 260px;
+  }
+  input,
+  select {
+    box-sizing: border-box;
+    width: 100%;
+    height: 2.6rem;
+    padding: 0 0.6rem;
+    background: var(--panel);
+    color: #fff;
+    border: 1px solid #6b6b6b;
+    border-radius: 0;
+    font: 1rem Verdana, Arial, Helvetica, sans-serif;
+  }
+</style>

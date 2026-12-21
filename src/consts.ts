@@ -3,7 +3,8 @@ export const SITE_DESCRIPTION =
   'A community putting things on the Sega Dreamcast that were never supposed to fit.';
 
 export const HOME_NEWS_COUNT = 3;
-export const HOME_PORTS_COUNT = 8;
+export const HOME_RELEASED_COUNT = 5;
+export const HOME_UPCOMING_COUNT = 2;
 
 export const LINKS = {
   dca3: 'https://dca3.net/',

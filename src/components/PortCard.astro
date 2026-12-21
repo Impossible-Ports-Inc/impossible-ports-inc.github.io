@@ -3,15 +3,18 @@ import type { CollectionEntry } from 'astro:content';
 import Card from './Card.astro';
 import FormattedDate from './FormattedDate.astro';
 import PortArt from './PortArt.astro';
-interface Props {
+import type { HTMLAttributes } from 'astro/types';
+
+interface Props extends Omit<HTMLAttributes<'li'>, 'title'> {
   port: CollectionEntry<'ports'>;
+  showStage?: boolean;
 }
-const { port } = Astro.props;
+const { port, showStage = false, ...attrs } = Astro.props;
 ---
 
-<Card href={`/ports/${port.id}/`} title={port.data.title}>
+<Card href={`/ports/${port.id}/`} title={port.data.title} {...attrs}>
   <PortArt slot="art" port={port} />
-  {port.data.stage === 'upcoming' && <span class="badge">Upcoming</span>}
+  {showStage && port.data.stage === 'upcoming' && <span class="badge">Upcoming</span>}
   <p class="muted">Updated <FormattedDate date={port.data.updated} /></p>
   <p>{port.data.description}</p>
 </Card>

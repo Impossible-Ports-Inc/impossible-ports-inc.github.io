@@ -5,6 +5,7 @@ The [Impossible Ports Inc](https://impossible-ports-inc.github.io) website, buil
 ```sh
 npm install
 npm run dev      # local preview
+npm test         # search tests
 npm run build    # type check and build into dist/
 ```
 
@@ -34,7 +35,7 @@ image: /images/my-port.jpg # optional, in public/images; otherwise a title card 
 Longer description.
 ```
 
-The home page shows the 8 most recently updated ports. When a port gets an update, change its `updated` date.
+The home page shows the 5 most recently updated released ports and the 2 most recently updated upcoming ones. When a port gets an update, change its `updated` date.
 
 ## Add a news entry
 
