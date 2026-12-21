@@ -1,6 +1,6 @@
 ---
 title: Resident Evil 4 (lamb2k)
-description: The GameCube game's recovered code, from New Game into the castle.
+description: The decompiled GameCube game, from New Game into the castle.
 updated: 2026-11-11
 game: Resident Evil 4
 platform: GameCube
@@ -24,4 +24,4 @@ imageCredit:
   url: https://www.youtube.com/watch?v=VgXaSK66vrc
 ---
 
-One of two separate Resident Evil 4 ports. It runs the GameCube game's own recovered code with a native PowerVR renderer and VMU saves. Test 27.2 plays from New Game into the castle.
+One of two separate Resident Evil 4 ports. It runs the decompiled GameCube game with a native PowerVR renderer and VMU saves. Test 27.2 plays from New Game into the castle.
