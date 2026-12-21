@@ -31,7 +31,8 @@ const ports = defineCollection({
     ownFiles: z.boolean().default(true),
     source: z.url().optional(),
     website: z.url().optional(),
-    builder: z.url().optional(),
+    /** Page that builds a disc image from the player's own files, in the browser. */
+    onlineBuilder: z.url().optional(),
     /** Optional image in /public. Without one, a title card is drawn. */
     image: z.string().optional(),
   }),

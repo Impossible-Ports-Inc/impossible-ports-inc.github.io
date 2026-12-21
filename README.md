@@ -29,6 +29,7 @@ basedOn: some decompilation # optional
 ownFiles: true             # needs the player's own game files
 source: https://github.com/someone/my-port # optional
 website: https://example.com # optional
+onlineBuilder: https://example.com/build # optional, builds a disc image in the browser
 image: /images/my-port.jpg # optional, in public/images; otherwise a title card is drawn
 ---
 

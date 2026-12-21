@@ -11,7 +11,7 @@ basedOn: re3 and librw
 ownFiles: true
 source: https://github.com/Impossible-Ports-Inc/dca3-game
 website: https://dca3.net/miami/
-builder: https://skmp.dev/dca3-repack/miami/
+onlineBuilder: https://skmp.dev/dca3-repack/miami/
 image: /images/dca3-miami.gif
 ---
 
