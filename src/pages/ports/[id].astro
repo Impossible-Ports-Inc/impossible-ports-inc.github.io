@@ -23,7 +23,7 @@ const { Content } = await render(port);
     {p.image && <img src={p.image} alt={`Screenshot of ${p.title}`} />}
     <div class="actions">
       {p.website && <a class="button" href={p.website}>Website</a>}
-      {p.builder && <a class="button" href={p.builder}>Online Builder</a>}
+      {p.onlineBuilder && <a class="button" href={p.onlineBuilder}>Online Builder</a>}
       {p.source && <a class:list={['button', { alt: p.website }]} href={p.source}>Source code</a>}
     </div>
     <dl>
