@@ -9,6 +9,10 @@ stage: "upcoming"
 status: "First beta shown, not released yet"
 video: "https://www.youtube.com/watch?v=yirXzLG6l48"
 website: "https://www.youtube.com/@carnagegod"
+image: /images/ports/virtua-racing-deluxe.jpg
+imageCredit:
+  name: carnagegod
+  url: https://www.youtube.com/watch?v=yirXzLG6l48
 ---
 
 Developed alongside a Nintendo 64 port, which is the main focus for now. The developer reports 60 fps on real hardware.
