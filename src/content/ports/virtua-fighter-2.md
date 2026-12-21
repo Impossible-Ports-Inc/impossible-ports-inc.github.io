@@ -6,8 +6,11 @@ game: "Virtua Fighter 2"
 authors: ["jnmartin84"]
 stage: "upcoming"
 status: "\"Coming soon\""
-video: "https://www.youtube.com/watch?v=rkVqORmsAvE"
 website: "https://www.youtube.com/@jnmartin84"
+youtube:
+  - url: https://www.youtube.com/watch?v=rkVqORmsAvE
+    title: "Virtua Fighter 2 Dreamcast pre-release"
+    channel: "jnmartin84"
 image: /images/ports/virtua-fighter-2.jpg
 imageCredit:
   name: jnmartin84
