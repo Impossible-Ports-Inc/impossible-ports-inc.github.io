@@ -7,8 +7,11 @@ platform: "PlayStation"
 authors: ["StiffPeaks"]
 stage: "upcoming"
 status: "In development"
-video: "https://www.youtube.com/watch?v=Btucg66S0Fc"
 website: "https://www.youtube.com/@StiffPeak"
+youtube:
+  - url: https://www.youtube.com/watch?v=4GkeVGPop_M
+    title: "Tobal No. 1 - Dreamcast port - Quest mode"
+    channel: "StiffPeaks"
 image: /images/ports/tobal-no-1.jpg
 imageCredit:
   name: StiffPeaks
