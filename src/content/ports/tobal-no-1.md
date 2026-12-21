@@ -9,6 +9,10 @@ stage: "upcoming"
 status: "In development"
 video: "https://www.youtube.com/watch?v=Btucg66S0Fc"
 website: "https://www.youtube.com/@StiffPeak"
+image: /images/ports/tobal-no-1.jpg
+imageCredit:
+  name: StiffPeaks
+  url: https://www.youtube.com/watch?v=Btucg66S0Fc
 ---
 
 Captured on a real Dreamcast, with Quest mode shown. The developer plans to release it once there is an easy way to build it from your own copy of the game.
