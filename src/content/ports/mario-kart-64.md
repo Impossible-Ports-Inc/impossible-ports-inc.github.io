@@ -1,7 +1,7 @@
 ---
 title: "Mario Kart 64"
 description: "Four-player racing at 30 fps, with music."
-updated: 2026-08-24
+updated: 2025-08-07
 game: "Mario Kart 64"
 platform: "Nintendo 64"
 authors: ["jnmartin84"]
