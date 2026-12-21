@@ -12,6 +12,16 @@ ownFiles: true
 source: https://github.com/Impossible-Ports-Inc/dca3-game
 website: https://dca3.net/liberty/
 onlineBuilder: https://skmp.dev/dca3-repack/liberty/
+youtube:
+  - url: https://www.youtube.com/watch?v=P0l2GgFDoGI
+    title: "Grand Theft Auto 3: Sega Dreamcast FPS Testing"
+    channel: "Falco Girgis"
+  - url: https://www.youtube.com/watch?v=6MFN7QiF83M
+    title: "GTA3 on the Sega Dreamcast is incredible"
+    channel: "Modern Vintage Gamer"
+  - url: https://www.youtube.com/watch?v=QWpf8BBAnq0
+    title: "DF Retro: The NEW Grand Theft Auto 3 Dreamcast Port Is A Miracle... And It's Just The Beginning"
+    channel: "Digital Foundry"
 image: /images/dca3-liberty.gif
 ---
 
