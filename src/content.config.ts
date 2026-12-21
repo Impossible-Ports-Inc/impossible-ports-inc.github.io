@@ -18,7 +18,7 @@ const ports = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    /** Last commit or release, whichever is newer. Drives the sort order. */
+    /** Latest release, not last commit. For upcoming ports, the latest announcement. Sets the order. */
     updated: z.coerce.date(),
     game: z.string(),
     /** Platform of the version the port is based on. Leave out if the author has not said. */
