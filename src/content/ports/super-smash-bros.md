@@ -10,7 +10,13 @@ status: "Prerelease; described by its author as fully playable, with minor visua
 ownFiles: true
 basedOn: "ssb-decomp-re"
 source: "https://github.com/beigeceleron/ssb64-dc"
-video: "https://www.youtube.com/watch?v=62vHxh6RL3E"
+youtube:
+  - url: https://www.youtube.com/watch?v=62vHxh6RL3E
+    title: "NEW! Super Smash Bros for the Sega Dreamcast"
+    channel: "thesegaguru"
+  - url: https://www.youtube.com/watch?v=2gi7_2ybjYE
+    title: "🚨🔥 SUPER SMASH BROS. 64 NO SEGA DREAMCAST?! ISSO MESMO! 🔥🚨"
+    channel: "Dreamcast Nostalgia"
 image: /images/ports/super-smash-bros.jpg
 imageCredit:
   name: thesegaguru
