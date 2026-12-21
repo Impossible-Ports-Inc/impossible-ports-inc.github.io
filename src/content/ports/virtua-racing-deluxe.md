@@ -1,0 +1,14 @@
+---
+title: "Virtua Racing Deluxe"
+description: "Longer draw distance, better car models and analogue controls."
+updated: 2026-12-04
+game: "Virtua Racing Deluxe"
+platform: "Sega 32X"
+authors: ["carnagegod"]
+stage: "upcoming"
+status: "First beta shown, not released yet"
+video: "https://www.youtube.com/watch?v=yirXzLG6l48"
+website: "https://www.youtube.com/@carnagegod"
+---
+
+Developed alongside a Nintendo 64 port, which is the main focus for now. The developer reports 60 fps on real hardware.
