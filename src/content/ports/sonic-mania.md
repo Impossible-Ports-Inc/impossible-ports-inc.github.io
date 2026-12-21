@@ -1,7 +1,7 @@
 ---
 title: "Sonic Mania"
 description: "Sonic Mania on the console it looks born for."
-updated: 2026-10-27
+updated: 2026-10-06
 game: "Sonic Mania"
 platform: "PC"
 authors: ["Michael Fadely", "jnmartin84", "Falco Girgis"]
