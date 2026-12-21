@@ -7,8 +7,14 @@ platform: "Arcade"
 authors: ["StiffPeaks"]
 stage: "upcoming"
 status: "In development; arcade mode shown running"
-video: "https://www.youtube.com/watch?v=PY9VTTPK8to"
 website: "https://www.youtube.com/@StiffPeak"
+youtube:
+  - url: https://www.youtube.com/watch?v=PY9VTTPK8to
+    title: "Sega Rally 2 Arcade - Dreamcast port - WIP - Full arcade mode"
+    channel: "StiffPeaks"
+  - url: https://www.youtube.com/watch?v=yNFv2UXw29o
+    title: "More Model 3 Ports for the Dreamcast Sega Denied Us!"
+    channel: "MrThunderwing"
 image: /images/ports/sega-rally-2-arcade.jpg
 imageCredit:
   name: StiffPeaks
