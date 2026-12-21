@@ -10,6 +10,16 @@ status: "Build it from source"
 ownFiles: true
 basedOn: "The ZeldaRET Ocarina of Time decompilation"
 source: "https://github.com/jnmartin84/oot-dc"
+youtube:
+  - url: https://www.youtube.com/watch?v=lg0DjylTJmc
+    title: "Legend of Zelda: Ocarina of Time - Sega Dreamcast Port"
+    channel: "Falco Girgis"
+  - url: https://www.youtube.com/watch?v=q3zkDz2YbW4
+    title: "The Legend of Zelda - Ocarina of Time | Running on Sega Dreamcast!"
+    channel: "The Dreamcast Junkyard"
+  - url: https://www.youtube.com/watch?v=DplA-L3G3eo
+    title: "OUT NOW! Legend of Zelda Ocarina of Time for the Sega Dreamcast"
+    channel: "thesegaguru"
 image: /images/ports/ocarina-of-time.jpg
 imageCredit:
   name: Falco Girgis
