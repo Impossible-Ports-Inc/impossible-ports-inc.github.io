@@ -26,9 +26,8 @@ const { Content } = await render(port);
     )}
     <div class="actions">
       {p.website && <a class="button" href={p.website}>Website</a>}
-      {p.video && <a class:list={['button', { alt: p.website }]} href={p.video}>Watch video</a>}
       {p.onlineBuilder && <a class="button" href={p.onlineBuilder}>Online Builder</a>}
-      {p.source && <a class:list={['button', { alt: p.website || p.video }]} href={p.source}>Source code</a>}
+      {p.source && <a class:list={['button', { alt: p.website }]} href={p.source}>Source code</a>}
     </div>
     <dl>
       <dt>Last updated</dt>

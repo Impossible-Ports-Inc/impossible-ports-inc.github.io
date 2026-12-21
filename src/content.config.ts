@@ -32,7 +32,6 @@ const ports = defineCollection({
     ownFiles: z.boolean().optional(),
     source: z.url().optional(),
     website: z.url().optional(),
-    video: z.url().optional(),
     /** Up to 3 videos of the port. Put the author's own first, then press coverage. */
     youtube: z
       .array(
