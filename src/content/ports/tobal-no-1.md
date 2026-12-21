@@ -1,0 +1,14 @@
+---
+title: "Tobal No. 1"
+description: "DreamFactory's PlayStation fighter, Quest mode included."
+updated: 2026-11-21
+game: "Tobal No. 1"
+platform: "PlayStation"
+authors: ["StiffPeaks"]
+stage: "upcoming"
+status: "In development"
+video: "https://www.youtube.com/watch?v=Btucg66S0Fc"
+website: "https://www.youtube.com/@StiffPeak"
+---
+
+Captured on a real Dreamcast, with Quest mode shown. The developer plans to release it once there is an easy way to build it from your own copy of the game.
