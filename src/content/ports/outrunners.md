@@ -10,6 +10,13 @@ status: "Version 0.5.2; no FM sound or network mode yet"
 ownFiles: true
 basedOn: "cheviman's native port"
 source: "https://github.com/MisterPezz82/OutRunners-Dreamcast"
+youtube:
+  - url: https://www.youtube.com/watch?v=G8PMRhnNSzU
+    title: "Outrunners Drifts onto Sega Dreamcast"
+    channel: "The SEGAGuys"
+  - url: https://www.youtube.com/watch?v=mBD9p-M5ZJo
+    title: "OutRunners (Sega Genesis vs Dreamcast) Real Hardware Comparison"
+    channel: "VCDECIDE"
 image: /images/ports/outrunners.jpg
 imageCredit:
   name: MisterPezz82
