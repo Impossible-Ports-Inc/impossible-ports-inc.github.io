@@ -11,6 +11,16 @@ ownFiles: true
 basedOn: "sonicdcer's Star Fox 64 decompilation"
 source: "https://github.com/jnmartin84/sf64-dc"
 onlineBuilder: "https://colab.research.google.com/drive/1Suq7tQBAULNhyqxRV6TTFjnrDPYgndGm"
+youtube:
+  - url: https://www.youtube.com/watch?v=zWa4M0PDp8s
+    title: "Starfox 64 Sega Dreamcast Port - Initial Release"
+    channel: "Falco Girgis"
+  - url: https://www.youtube.com/watch?v=sHlC1FcNoOo
+    title: "Star Fox 64 (Nintendo 64 vs Dreamcast) Real Hardware Comparison"
+    channel: "VCDECIDE"
+  - url: https://www.youtube.com/watch?v=iAWRNzYE0EM
+    title: "Star Fox 64 Decomp Ported to Dreamcast! Out Now"
+    channel: "Video Game Esoterica"
 image: /images/ports/star-fox-64.jpg
 imageCredit:
   name: jnmartin84
