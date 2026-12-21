@@ -2,12 +2,15 @@
 import Base from '../layouts/Base.astro';
 import NewsCard from '../components/NewsCard.astro';
 import PortCard from '../components/PortCard.astro';
-import { HOME_NEWS_COUNT, HOME_PORTS_COUNT, LINKS, SITE_DESCRIPTION } from '../consts';
+import { HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION } from '../consts';
 import { getNews, getPorts } from '../lib';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
-const allPorts = await getPorts();
-const ports = allPorts.slice(0, HOME_PORTS_COUNT);
+const ports = await getPorts();
+const groups = [
+  { stage: 'released', title: 'Released', count: HOME_RELEASED_COUNT },
+  { stage: 'upcoming', title: 'Upcoming', count: HOME_UPCOMING_COUNT },
+].map((group) => ({ ...group, ports: ports.filter((p) => p.data.stage === group.stage) }));
 ---
 
 <Base>
@@ -42,15 +45,26 @@ const ports = allPorts.slice(0, HOME_PORTS_COUNT);
   <section>
     <h2>Dreamcast Ports</h2>
     <p class="section-sub">Most recently updated first</p>
-    <ul class="grid">
-      {ports.map((port) => <PortCard port={port} />)}
-      <li class="all">
-        <a href="/ports/">
-          <strong>Show all</strong>
-          <span>{allPorts.length} {allPorts.length === 1 ? 'port' : 'ports'} &raquo;</span>
-        </a>
-      </li>
-    </ul>
+    {
+      groups.map((group) => (
+        <div class="group">
+          <h3>{group.title}</h3>
+          <ul class="grid">
+            {group.ports.slice(0, group.count).map((port) => (
+              <PortCard port={port} />
+            ))}
+            <li class="all">
+              <a href={`/ports/?stage=${group.stage}`}>
+                <strong>Show all</strong>
+                <span>
+                  {group.ports.length} {group.stage} &raquo;
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      ))
+    }
   </section>
 </Base>
 
@@ -109,6 +123,13 @@ const ports = allPorts.slice(0, HOME_PORTS_COUNT);
   .builder:hover {
     background: var(--gold);
     color: #000;
+  }
+  .group + .group {
+    margin-top: 2rem;
+  }
+  .group h3 {
+    font-size: 1.4rem;
+    color: var(--gold-soft);
   }
   .all a {
     box-sizing: border-box;

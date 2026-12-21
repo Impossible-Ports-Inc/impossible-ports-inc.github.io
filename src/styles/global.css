@@ -12,6 +12,9 @@
   --slab: 'Alfa Slab One', 'Rockwell', serif;
   --bar: linear-gradient(90deg, #dfa539, #c2410c 30%, #2f5fe0 75%, #5fc3f5);
 }
+[hidden] {
+  display: none !important;
+}
 html {
   scrollbar-color: var(--gold) #0d0f13;
 }
