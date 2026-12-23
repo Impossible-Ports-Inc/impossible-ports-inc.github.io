@@ -1,13 +1,14 @@
 ---
 title: "Halo: Dreamcast Evolved"
 description: The full Halo campaign and online multiplayer, with new graphics effects made for the Dreamcast.
-updated: 2026-12-09
+updated: 2026-12-22
 game: "Halo: Combat Evolved"
 platform: Xbox
 authors: [Jilted Valkyrie]
-stage: upcoming
-status: Closed beta, open beta planned for 22 December 2026
+stage: released
+status: Campaign v0.90, multiplayer 0.80
 ownFiles: true
+basedOn: The OpenCE Halo decompilation, as the reference for a new Dreamcast engine
 website: https://x.com/JiltedValkyrie
 youtube:
   - url: https://www.youtube.com/watch?v=QjBpurEQ9EI
@@ -25,4 +26,4 @@ imageCredit:
   url: https://www.youtube.com/watch?v=9EvlNVpMKMc
 ---
 
-The campaign is playable from beginning to end. The author describes it as its own take on Halo instead of a 1:1 port, with skulls and an Outpost Firefight mode. It supports crossplay, mouse and keyboard, and dual analog sticks through an adapter. You need your own Halo and Halo 2 discs.
+The campaign is playable from beginning to end. The author describes it as its own take on Halo instead of a 1:1 port, with skulls and an Outpost Firefight mode. The source code is public, and a launcher builds the disc image. It supports crossplay, mouse and keyboard, and dual analog sticks through an adapter. You need your own Halo and Halo 2 discs.
