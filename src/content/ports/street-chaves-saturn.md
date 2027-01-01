@@ -23,5 +23,3 @@ imageCredit:
 The Saturn version has 15 fighters and 12 stages. Press R and Start during a fight to see your character's moves. The game saves settings and high scores to the Saturn's internal memory.
 
 VDP1 draws the fighters and effects while VDP2 scrolls the backgrounds. The game loads graphics, voices and sound effects into the RAM expansion at startup and plays the music from CD.
-
-[Download Street Chaves for Saturn (BIN/CUE in a ZIP)](https://drive.google.com/file/d/1G8MTmSkEXCSQj74LOXn1Zu9thkI8inyC/view?usp=sharing)
