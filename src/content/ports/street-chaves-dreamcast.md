@@ -21,5 +21,3 @@ imageCredit:
 ---
 
 CyberGamba's Brazilian PC fighting game gives the cast of Chaves moves inspired by Street Fighter. The Dreamcast port keeps the character endings, adapts the controls to the Dreamcast pad and saves settings and high scores to the VMU. The VMU screen also shows an animation.
-
-[Download Street Chaves for Dreamcast (ZIP)](https://drive.google.com/file/d/1EpfhIDtfyYExEOaJa2qKgE9k7-1LK3qe/view?usp=sharing). The archive includes the CDI, GDEMU cover art and a readme.
