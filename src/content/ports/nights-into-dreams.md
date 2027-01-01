@@ -4,9 +4,9 @@ description: "Sonic Team's Saturn classic brought to DC"
 updated: 2026-12-31
 game: "NiGHTS into Dreams"
 platform: "PC"
-alsoOn: "PlayStation 2"
-target: "Dreamcast"
-authors: [SpecialK]
+alsoOn: [ps2]
+target: dreamcast
+authors: [specialk]
 stage: released
 status: "RC testing"
 ownFiles: true
